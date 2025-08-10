@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1754410868 source:c:\users\kamil\documents\projekty c++\sortowanie bbomb\main.cpp
+	<iostream>
+	<time.h>
+	<windows.h>
+

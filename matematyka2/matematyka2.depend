@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1754489398 source:c:\users\kamil\documents\projekty c++\matematyka2\main.cpp
+	<iostream>
+	<cmath>
+	<iomanip>
+

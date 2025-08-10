@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1754067917 source:c:\users\kamil\documents\projekty c++\losowanie\main.cpp
+	<iostream>
+	<cstdlib>
+	<time.h>
+

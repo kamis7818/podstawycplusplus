@@ -1,0 +1,14 @@
+# depslib dependency file v1.0
+1754505674 source:c:\users\kamil\documents\projekty c++\quizz obiektowy\pytanie.cpp
+	<iostream>
+	"pytanie.h"
+	<fstream>
+	<cstdlib>
+
+1754505479 c:\users\kamil\documents\projekty c++\quizz obiektowy\pytanie.h
+	<iostream>
+
+1754505500 source:c:\users\kamil\documents\projekty c++\quizz obiektowy\main.cpp
+	<iostream>
+	"pytanie.h"
+

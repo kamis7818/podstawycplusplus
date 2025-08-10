@@ -1,0 +1,12 @@
+# depslib dependency file v1.0
+1743445502 source:c:\users\kamil\documents\projekty c++\sfmltest\main.cpp
+	<iostream>
+
+1754511360 source:c:\users\kamil\documents\projekty c++\sfmltest\wojownik.cpp
+	"wojownik.h"
+	<iostream>
+	<cstdlib>
+
+1754511360 c:\users\kamil\documents\projekty c++\sfmltest\wojownik.h
+	<string>
+

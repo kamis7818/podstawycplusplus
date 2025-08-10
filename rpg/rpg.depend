@@ -1,0 +1,16 @@
+# depslib dependency file v1.0
+1754507919 source:c:\users\kamil\documents\projekty c++\rpg\main.cpp
+	<iostream>
+	<ctime>
+	<cstdlib>
+	"wojownik.h"
+
+1754508509 c:\users\kamil\documents\projekty c++\rpg\wojownik.h
+	<iostream>
+	<string>
+
+1754508534 source:c:\users\kamil\documents\projekty c++\rpg\wojownik.cpp
+	<iostream>
+	<cstdlib>
+	"wojownik.h"
+

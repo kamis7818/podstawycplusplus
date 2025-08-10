@@ -1,0 +1,12 @@
+# depslib dependency file v1.0
+1754577248 source:c:\users\kamil\documents\projekty c++\wydarzenia\event.cpp
+	<iostream>
+	"event.h"
+
+1754577385 c:\users\kamil\documents\projekty c++\wydarzenia\event.h
+	<iostream>
+
+1754576698 source:c:\users\kamil\documents\projekty c++\wydarzenia\main.cpp
+	<iostream>
+	"event.h"
+

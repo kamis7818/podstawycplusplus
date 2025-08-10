@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1754317629 source:c:\users\kamil\documents\projekty c++\wskazniki\main.cpp
+	<iostream>
+	<time.h>
+	<cstdlib>
+
